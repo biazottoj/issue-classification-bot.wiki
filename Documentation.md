@@ -84,7 +84,7 @@ Edit the `Bot/config.json` file to configure the bot's behavior:
       - **/issue_repository**: the repository of the issue where the bot added the label
       - **/issue_updated_at**: the date and time when the issue where the bot added the label was last updated
       - **/issue_created_at**: the date and time when the issue where the bot added the label was created
-      #### Example:
+      #### Example of using customized fields on notifications:
       ```JSON
       "label": "Hi,\n\n/issue_label has been identified in issue #/issue_number with title: '/issue_title' and description: '/issue_description', created by @/issue_author in the /issue_repository repository.\nLink to the issue: /issue_link\n\nThis is an automated email. Replies to this message will not be read."
       ```
