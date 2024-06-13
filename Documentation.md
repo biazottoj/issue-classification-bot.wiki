@@ -109,7 +109,7 @@ Edit the `Bot/config.json` file to configure the bot's behavior:
           - **/issue_repository**: the repository of the lingering issue
           - **/issue_updated_at**: the date and time when the lingering issue was last updated
           - **/issue_created_at**: the date and time when the lingering issue was created
-        #### Example:
+        #### Example of notification considering lingering issues:
         ```JSON
         "lingering": [
           "Hi,\n\nThe following lingering issues have been identified:\n{}\nThis is an automated email. Replies to this message will not be read.",
