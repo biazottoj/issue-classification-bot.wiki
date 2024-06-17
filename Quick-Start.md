@@ -21,6 +21,9 @@ Edit the `Bot/config.json` file to configure the bot's behavior:
   * "both":        to set whether the bot's ML model should generate two separate labels based on the title and the description of the issue
 - `auto-label`: *Boolean* to set if the bot should automatically label new issues
 
+Here is an example of a the command `/tdbot label`
+
+![example label](https://github.com/biazottoj/issue-classification-bot/assets/61805911/01b1db2b-816c-4c0f-8a49-463224ffac38)
 
 ## Configuring notifications
 - `send-emails`: *Boolean* to set if the bot should send email notifications
