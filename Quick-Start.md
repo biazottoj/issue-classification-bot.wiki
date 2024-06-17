@@ -4,10 +4,6 @@ To install the bot, go to our [page on GH Marketplace](https://github.com/apps/i
 
 ![wiki-images drawio (1)](https://github.com/biazottoj/issue-classification-bot/assets/61805911/0af1640a-9eea-462d-8ae4-d69a737154d0)
 
-Then select to which repositories the bot will have access to (All repositories os specific ones).
-
-![wiki-images drawio (3)](https://github.com/biazottoj/issue-classification-bot/assets/61805911/517ba792-8d62-4b55-97f8-8eec0b4de988)
-
 ## Available commands
 
 Interact with the *Issue Classification Bot* by using the following commands in the comments of a GitHub issues:
