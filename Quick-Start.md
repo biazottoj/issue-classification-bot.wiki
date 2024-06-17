@@ -37,3 +37,5 @@ Edit the `Bot/config.json` file to configure the bot's behavior:
   - `except-labels`: the labels for which the bot does not send email notifications, specified as a *list of strings*: \["label1", "label2", ...]
   - `specific-labels`: the labels for which the bot sends email notifications, specified as a *list of strings*: \["label1", "label2", ...]
  - `recipients`: the list of email addresses of contributors that should receive email notifications, specified as a *list of strings*: \["emailAddress1", "emailAddress2", ...]
+
+[Here is an example](https://drive.google.com/file/d/1rPg2f7LevPTln1DhPHE_JjmGn5dpr7Yp/view?usp=sharing) of an email sent by the bot based on a label.
