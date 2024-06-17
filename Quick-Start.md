@@ -1,6 +1,6 @@
 ## Installing the bot on a repository
 
-To install the bot, go to our [page on GH Marketplace](https://github.com/apps/issue-classification-bot?targe=_blank) and click on Install.
+To install the bot, go to our [page on GH Marketplace](https://github.com/apps/issue-classification-bot?target=_blank) and click on Install.
 
 ![wiki-images drawio (1)](https://github.com/biazottoj/issue-classification-bot/assets/61805911/0af1640a-9eea-462d-8ae4-d69a737154d0)
 
