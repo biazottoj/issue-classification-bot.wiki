@@ -4,6 +4,9 @@ To install the bot, go to our <a href="https://github.com/apps/issue-classificat
 
 ![wiki-images drawio (1)](https://github.com/biazottoj/issue-classification-bot/assets/61805911/0af1640a-9eea-462d-8ae4-d69a737154d0)
 
+
+For the complete documentation, please refer to the [Documentation page](https://github.com/biazottoj/issue-classification-bot/wiki/Documentation#configuring-the-bot)
+
 ## Available commands
 
 Interact with the *Issue Classification Bot* by using the following commands in the comments of a GitHub issues:
