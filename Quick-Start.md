@@ -51,10 +51,38 @@ To configure the bot automatically assign a label when a issue is created, you c
 ```
 With `auto-label`: true , issues such as the following would receive the label "SATD":
 
-> Summary: FileNotFound on DFS block file\
-Description: While run the sort benchmark a reduce failed with: (No such file or directory) at Method) 
+> Summary: camel-http - does not remove httpClient.xxx URI options\
+Description: When using the options to configure httpClient using URI option, they should be removed from the uri that is left over to the HTTPProducer. should remove the httpClient.xxx so it's 
 
 While issues such as the following would receive the label "non-satd"
 
 > Summary: Opcodes.thrift missing from git repo\
 Description: It seems that Opcodes.thrift definition (required by Exprs.thrift in spec of TExprNode) is missing from git repository, causing project build failure.
+
+### Configuring notifications based on labels assigned to issues.
+Configuring notifications for cerain labels might help to keep track of specific problems. For instance, to keep track and receive emails for issues with the label "SATD," the following options could be used:
+```JSON
+"send-emails": true,
+"when-to-send": "label",
+"email-info": {
+   "which-labels": "specific",
+   "specific-labels": ["SATD"],
+   "recipients" : [
+      "contributor1@gmail.com",
+      "contributor2@yahoo.com"
+    ]
+   "email-body-template": {
+      "label": "Hi,\n\n/issue_label has been identified in issue #/issue_number",
+   }
+}
+```
+
+With the previous configuration, issues such as the following would trigger e-mails (i.e., the label SATD would be assigned to it):
+
+> Summary: Support using OperationAttributes through shell script\
+Description: Currently the ruby scripts for Put does not support setting of Operation Attributes through shell. It may be useful in some cases and also for testing. And that would give a full fledged support using shell.
+
+While issues such as the following would not trigger e-mails (i.e., non-satd label):
+
+> Summary: FileNotFound on DFS block file\
+Description: While run the sort benchmark a reduce failed with: (No such file or directory) at Method).
