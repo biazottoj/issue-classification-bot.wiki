@@ -41,3 +41,20 @@ Edit the `Bot/config.json` file to configure the bot's behavior:
  - `recipients`: the list of email addresses of contributors that should receive email notifications, specified as a *list of strings*: \["emailAddress1", "emailAddress2", ...]
 
 [Here is an example](https://drive.google.com/file/d/1rPg2f7LevPTln1DhPHE_JjmGn5dpr7Yp/view?usp=sharing) of an email sent by the bot based on a label.
+
+## Toy Examples
+
+### Configuring the bot to automatically assign labels to issues.
+To configure the bot automatically assign a label when a issue is created, you can alter the `auto-label` option on the configuration file:
+```JSON
+"auto-label": true
+```
+With `auto-label`: true , issues such as the following would receive the label "SATD":
+
+> Summary: FileNotFound on DFS block file\
+Description: While run the sort benchmark a reduce failed with: (No such file or directory) at Method) 
+
+While issues such as the following would receive the label "non-satd"
+
+> Summary: Opcodes.thrift missing from git repo\
+Description: It seems that Opcodes.thrift definition (required by Exprs.thrift in spec of TExprNode) is missing from git repository, causing project build failure.
