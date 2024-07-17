@@ -6,7 +6,7 @@ To install the bot, go to our <a href="https://github.com/apps/issue-classificat
 
 ## Configuring the bot
 
-To configure the bot, create a folder named `Bot` in the master branch of the repository you want to use the bot, and upload the [`config.json`]{https://github.com/biazottoj/issue-classification-bot/tree/main/Bot/config.json} file to this folder.
+To configure the bot, create a folder named `Bot` in the master branch of the repository you want to use the bot, and upload the `[config.json]{https://github.com/biazottoj/issue-classification-bot/tree/main/Bot/config.json}`file to this folder.
 
 You can now edit the `config.json` to configure the bot. Below, you will find the main options for configuring the bot. To check all available options, please refer to the [Documentation page](https://github.com/biazottoj/issue-classification-bot/wiki/Documentation#configuring-the-bot).
 
