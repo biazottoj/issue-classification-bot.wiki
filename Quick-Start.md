@@ -9,7 +9,9 @@ For the complete documentation, please refer to the [Documentation](https://gith
 ## Available commands
 
 Interact with the *Issue Classification Bot* by using the following commands in the comments of a GitHub issues:
-- `/tdbot label`: Automatically labels an issue using the ML model.
+- `/tdbot label`: Automatically labels an issue using the ML model. The bot can assign two labels
+  * "satd": indicates that the bot identified TD in the issue.
+  * "non-satd": indicates that the bot did not identify TD in the issue.
 - `/tdbot label <label>`: Manually labels an issue with the specified label.
 - `/tdbot help`: Displays this help message with command details.
 
