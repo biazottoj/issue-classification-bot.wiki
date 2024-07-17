@@ -16,8 +16,8 @@ Interact with the *Issue Classification Bot* by using the following commands in 
 - `/tdbot label`: Automatically labels an issue using the ML model. The bot can automatically assign two labels:
   * "satd": indicates that the bot identified TD in the issue.
   * "non-satd": indicates that the bot did not identify TD in the issue.
-- `/tdbot label <label>`: Manually labels an issue with the specified label.
-- `/tdbot help`: Displays this help message with command details.
+- `/tdbot label <label>`: Assign the specified label to the issue.
+- `/tdbot help`: Displays a help message with command details.
 
 ## Configuring (auto) labeling
 - `auto-label`: *Boolean* to set if the bot should automatically label new issues.
