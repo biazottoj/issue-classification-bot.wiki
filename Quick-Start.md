@@ -20,13 +20,13 @@ Interact with the *Issue Classification Bot* by using the following commands in 
 - `/tdbot help`: Displays this help message with command details.
 
 ## Configuring (auto) labeling
+- `auto-label`: *Boolean* to set if the bot should automatically label new issues.
 
-- `payload-type`: Choose between:
+- `payload-type`: refers to which fields will be analyzed by the bot to identify TD. You can choose between:
   * "title":       to set whether the bot's ML model should generate a label based on the title of the issue
   * "description": to set whether the bot's ML model should generate a label based on the description of the issue
   * "merged":      to set whether the bot's ML model should generate a single label based on the title and the description of the issue
   * "both":        to set whether the bot's ML model should generate two separate labels based on the title and the description of the issue
-- `auto-label`: *Boolean* to set if the bot should automatically label new issues
 
 [Here is an example](https://github.com/biazottoj/bot-evaluation/issues/3) of a the command `/tdbot label` based on the issue description.
 
