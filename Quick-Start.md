@@ -49,7 +49,7 @@ Interact with the *Issue Classification Bot* by using the following commands in 
     * "except":   if the bot should send email notifications for all kinds of labels except the ones specified in `except-labels`
     * "specific": if the bot should send email notifications only for the labels specified in `specific-labels`
   - `except-labels`: the labels for which the bot does not send email notifications, specified as a *list of strings*: \["label1", "label2", ...]
-  - `specific-labels`: the labels for which the bot sends email notifications, specified as a *list of strings*: \["label1", "label2", ...]
+  - `specific-labels`: the labels for which the bot sends email notifications, specified as a *list of strings*: \["label1", "label2", ...] (*default: ["SATD"]*)
  - `recipients`: the list of email addresses of contributors that should receive email notifications, specified as a *list of strings*: \["emailAddress1", "emailAddress2", ...]
 
 [Here is an example](https://drive.google.com/file/d/1rPg2f7LevPTln1DhPHE_JjmGn5dpr7Yp/view?usp=sharing) of an email sent by the bot based on a label.
