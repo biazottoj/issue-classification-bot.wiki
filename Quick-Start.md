@@ -6,15 +6,17 @@ To install the bot, go to our <a href="https://github.com/apps/issue-classificat
 
 ## Configuring the bot
 
+TD bot operates based on a configuration file. You can either setup your own configuration file, or let the bot use a default one.
+
 ### Setting your own configuration file
 
-To configure the bot, you may create a folder named `Bot`, and upload a file named `config.json` to this folder. This file contains the configuration options that will be used by the bot to label issues and send notification. The default configuration file can be found [here](https://github.com/biazottoj/issue-classification-bot/tree/main/Bot/config.json). Please, refer to [this repository](https://github.com/biazottoj/bot-evaluation) as an example of how the folder and file should look like. 
+To configure the bot, you may create a folder named `Bot`, and upload a file named `config.json` to this folder. This file contains the configuration options that will be used by the bot to label issues and send notification. The default configuration file can be found [here](https://github.com/biazottoj/issue-classification-bot/tree/main/Bot/config.json), and you can download it and upload to your repository. Please, refer to [this repository](https://github.com/biazottoj/bot-evaluation) as an example of how the folder and file should look like. 
 
 You can now edit the `config.json` to configure the bot (e.g., using Github's document editor) and set your preferences. Below in this quick-start guide, you will find the main options for configuring the bot. To check all available options, please refer to the [Documentation page](https://github.com/biazottoj/issue-classification-bot/wiki/Documentation#configuring-the-bot).
 
 ### Using a default configuration file
 
-Although having your own configuration file within a repository might increase the flexibility and usefulness of the bot, our bot is able to run without adding a configuration file to your repository. For this, we use a default configuration file which is stored within our bot source code. You can now edit the `config.json` to configure the bot. Below in this quick-start guide, you will find the main options for configuring the bot. To check all available options, please refer to the [Documentation page](https://github.com/biazottoj/issue-classification-bot/wiki/Documentation#configuring-the-bot).
+Although having your own configuration file within a repository might increase the flexibility and usefulness of the bot, our bot is able to run without adding a configuration file to your repository. For this, we use a default configuration file which is stored within our bot source code. The default configuration file can be found [here](https://github.com/biazottoj/issue-classification-bot/tree/main/Bot/config.json). Also, in the next sections we inform the default value of each configuration option.
 
 ## Available commands
 
@@ -26,8 +28,7 @@ Interact with the *Issue Classification Bot* by using the following commands in 
 - `/tdbot help`: Displays a help message with command details.
 
 ## Configuring (auto) labeling
-- `auto-label`: *Boolean* to set if the bot should automatically label new issues.
-
+- `auto-label`: *Boolean* to set if the bot should automatically label new issues. (*default: false*)
 - `payload-type`: refers to which fields will be analyzed by the bot to identify TD. You can choose between:
   * "title":       to set whether the bot's ML model should generate a label based on the title of the issue
   * "description": to set whether the bot's ML model should generate a label based on the description of the issue
