@@ -6,9 +6,15 @@ To install the bot, go to our <a href="https://github.com/apps/issue-classificat
 
 ## Configuring the bot
 
-To configure the bot, create a folder named `Bot`, and upload a file named `config.json` to this folder. This file contains the configuration option that will be used by the bot to label issues and send notification. You can download a ready-to-use configuration file [here](https://github.com/biazottoj/issue-classification-bot/tree/main/Bot/config.json). Please, refer to [this repository](https://github.com/biazottoj/bot-evaluation) as an example of how the folder and file should look like.
+### Setting your own configuration file
 
-You can now edit the `config.json` to configure the bot. Below in this quick-start guide, you will find the main options for configuring the bot. To check all available options, please refer to the [Documentation page](https://github.com/biazottoj/issue-classification-bot/wiki/Documentation#configuring-the-bot).
+To configure the bot, you may create a folder named `Bot`, and upload a file named `config.json` to this folder. This file contains the configuration options that will be used by the bot to label issues and send notification. The default configuration file can be found [here](https://github.com/biazottoj/issue-classification-bot/tree/main/Bot/config.json). Please, refer to [this repository](https://github.com/biazottoj/bot-evaluation) as an example of how the folder and file should look like. 
+
+You can now edit the `config.json` to configure the bot (e.g., using Github's document editor) and set your preferences. Below in this quick-start guide, you will find the main options for configuring the bot. To check all available options, please refer to the [Documentation page](https://github.com/biazottoj/issue-classification-bot/wiki/Documentation#configuring-the-bot).
+
+### Using a default configuration file
+
+Although having your own configuration file within a repository might increase the flexibility and usefulness of the bot, our bot is able to run without adding a configuration file to your repository. For this, we use a default configuration file which is stored within our bot source code. You can now edit the `config.json` to configure the bot. Below in this quick-start guide, you will find the main options for configuring the bot. To check all available options, please refer to the [Documentation page](https://github.com/biazottoj/issue-classification-bot/wiki/Documentation#configuring-the-bot).
 
 ## Available commands
 
