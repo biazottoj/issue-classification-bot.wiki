@@ -16,7 +16,7 @@ You can now edit the `config.json` to configure the bot (e.g., using Github's do
 
 ### Using a default configuration file
 
-Although having your own configuration file within a repository might increase the flexibility and usefulness of the bot, our bot is able to run without adding a configuration file to your repository. For this, we use a default configuration file which is stored within our bot source code. The default configuration file can be found [here](https://github.com/biazottoj/issue-classification-bot/tree/main/Bot/config.json). Also, in the next sections we inform the default value of each configuration option.
+Although having your own configuration file within a repository might increase the flexibility and usefulness of the bot, our bot is able to run without adding a configuration file to your repository. In this scenario, we use a default configuration file which is stored within our bot source code. The default configuration file can be found [here](https://github.com/biazottoj/issue-classification-bot/tree/main/Bot/config.json). Also, in the next sections we inform the default values of each configuration option.
 
 ## Available commands
 
