@@ -6,7 +6,7 @@ To install the bot, go to our <a href="https://github.com/apps/tagdebt-bot" targ
 
 ## Configuring the bot
 
-TD bot operates based on a configuration file. You can either setup your own configuration file, or let the bot use a default one.
+TagDebt bot operates based on a configuration file. You can either setup your own configuration file, or let the bot use a default one.
 
 ### Setting your own configuration file
 
