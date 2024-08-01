@@ -1,6 +1,6 @@
 ## Installing the bot on a repository
 
-To install the bot, go to our <a href="https://github.com/apps/issue-classification-bot" target="_blank">page on GH Marketplace</a> and click on Install. During the installation process, you can select the repositories in which the bot will operate.
+To install the bot, go to our <a href="https://github.com/apps/tagdebt-bot" target="_blank">page on GH Marketplace</a> and click on Install. During the installation process, you can select the repositories in which the bot will operate.
 
 ![wiki-images drawio (1)](https://github.com/biazottoj/issue-classification-bot/assets/61805911/0af1640a-9eea-462d-8ae4-d69a737154d0)
 
